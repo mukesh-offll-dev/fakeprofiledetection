@@ -1,0 +1,9 @@
+flask
+flask-cors
+gunicorn
+pymongo[srv]
+scikit-learn
+pandas
+numpy
+Pillow
+imagehash
